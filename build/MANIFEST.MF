@@ -1,0 +1,4 @@
+Manifest-Version: 1.0
+Main-Class: com.keygenerator.app.RsaKeyGeneratorApp
+Implementation-Title: RSA Key Generator
+Implementation-Version: 1.0.0
